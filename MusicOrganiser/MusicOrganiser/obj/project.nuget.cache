@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "+cBk2zfDYJs=",
+  "success": true,
+  "projectFilePath": "/Users/user/Desktop/MusicOrganiser — копия/MusicOrganiser/MusicOrganiser.csproj",
+  "expectedPackageFiles": [
+    "/Users/user/.nuget/packages/managedbass/3.1.1/managedbass.3.1.1.nupkg.sha512",
+    "/Users/user/.nuget/packages/spectre.console/0.49.2-preview.0.76/spectre.console.0.49.2-preview.0.76.nupkg.sha512"
+  ],
+  "logs": []
+}
